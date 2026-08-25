@@ -1,3 +1,6 @@
+# Contributing
+
+Thank you for contributing!
 # Contributing to MergeOS
 
 Thanks for helping improve MergeOS. This project accepts regular contributions and bounty work. Bounty PRs must follow the extra claim and evidence rules in [BOUNTY-POLICY.md](BOUNTY-POLICY.md).
